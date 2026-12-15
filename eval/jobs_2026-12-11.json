@@ -1,0 +1,655 @@
+{
+  "description": "2026-12-11/12 に人手で選別した19件の評価集。選別層の回帰テスト基準として使う。expected.verdict は現在の希望条件（完全リモート・副業規模・プログラミング）での結論。",
+  "screened_on": "2026-12-11/2026-12-12",
+  "jobs": [
+    {
+      "id": "cw-13656488",
+      "source": "crowdworks",
+      "title": "動画編集プラットフォームの新規開発案件",
+      "url": "https://crowdworks.jp/public/jobs/13656488",
+      "pay": {
+        "type": "monthly",
+        "min_jpy": 161280,
+        "max_jpy": 201600,
+        "note": "本文の見込み額。一覧表示は固定200,000〜250,000円で不一致"
+      },
+      "hours_per_month": {
+        "min": 64,
+        "max": 64,
+        "note": "週2日程度"
+      },
+      "remote": {
+        "fully_remote": true,
+        "evidence": "勤務形態：フルリモート"
+      },
+      "deadline": "2026-12-25",
+      "applicants_snapshot": {
+        "count": 2,
+        "as_of": "2026-12-11"
+      },
+      "restrictions": [],
+      "expected": {
+        "verdict": "exclude",
+        "reasons": [
+          "月64時間で副業規模（月40時間目安）を超える",
+          "TechDirect側ページは募集終了（2026-12-12確認）"
+        ]
+      }
+    },
+    {
+      "id": "cw-13656417",
+      "source": "crowdworks",
+      "title": "Vercel・Supabaseを活用した業務システムの保守・運用エンジニア募集",
+      "url": "https://crowdworks.jp/public/jobs/13656417",
+      "pay": {
+        "type": "hourly",
+        "min_jpy": 1500,
+        "max_jpy": 2000,
+        "note": "本文は報酬：相談"
+      },
+      "hours_per_month": {
+        "min": 20,
+        "max": 20,
+        "note": "週5時間程度"
+      },
+      "remote": {
+        "fully_remote": true,
+        "evidence": "勤務形態：フルリモート／場所：フルリモート"
+      },
+      "deadline": "2026-12-25",
+      "applicants_snapshot": {
+        "count": 32,
+        "as_of": "2026-12-11"
+      },
+      "restrictions": [],
+      "expected": {
+        "verdict": "maybe",
+        "reasons": [
+          "単価が希望下限を下回る",
+          "障害対応の時間帯（日中対応可否）が不明"
+        ]
+      }
+    },
+    {
+      "id": "cw-13650763",
+      "source": "crowdworks",
+      "title": "CakePHP 5/PHP 8 社内業務システム（受発注・在庫・出荷）の保守と障害対応",
+      "url": "https://crowdworks.jp/public/jobs/13650763",
+      "pay": {
+        "type": "monthly",
+        "min_jpy": 30000,
+        "max_jpy": 30000,
+        "note": "試用50,000円、以降月30,000円（3時間まで）+超過5,000円/時"
+      },
+      "hours_per_month": {
+        "min": null,
+        "max": null,
+        "note": "月3時間まで＋超過分"
+      },
+      "remote": {
+        "fully_remote": true,
+        "evidence": "勤務形態：完全リモート"
+      },
+      "deadline": "2026-12-17",
+      "applicants_snapshot": {
+        "count": 74,
+        "as_of": "2026-12-11"
+      },
+      "restrictions": [
+        "NDA必須",
+        "越境EC・輸出入事業を営む者は対象外"
+      ],
+      "expected": {
+        "verdict": "exclude",
+        "reasons": [
+          "本業（輸出入関連）と競合する可能性",
+          "単価が低い"
+        ]
+      }
+    },
+    {
+      "id": "cw-13644347",
+      "source": "crowdworks",
+      "title": "Python で業務の自動化と API 開発（FastAPI・GAS）｜月20〜40時間・フルリモート",
+      "url": "https://crowdworks.jp/public/jobs/13644347",
+      "pay": {
+        "type": "hourly",
+        "min_jpy": 4000,
+        "max_jpy": 5000,
+        "note": "本文は報酬：ご相談"
+      },
+      "hours_per_month": {
+        "min": 20,
+        "max": 40,
+        "note": "平日夜・土日歓迎、副業OK"
+      },
+      "remote": {
+        "fully_remote": true,
+        "evidence": "勤務形態：フルリモート"
+      },
+      "deadline": "2026-12-19",
+      "applicants_snapshot": {
+        "count": 250,
+        "as_of": "2026-12-14"
+      },
+      "restrictions": [],
+      "expected": {
+        "verdict": "recommend",
+        "reasons": [
+          "副業規模・完全リモート・単価レンジ適合",
+          "応募者250人/募集3名で競争は激しい"
+        ]
+      }
+    },
+    {
+      "id": "cw-13644331",
+      "source": "crowdworks",
+      "title": "React／TypeScript で Web サービスの機能開発｜月20〜40時間・フルリモート",
+      "url": "https://crowdworks.jp/public/jobs/13644331",
+      "pay": {
+        "type": "hourly",
+        "min_jpy": 4000,
+        "max_jpy": 5000,
+        "note": "本文は報酬：ご相談"
+      },
+      "hours_per_month": {
+        "min": 20,
+        "max": 40,
+        "note": "平日夜・土日歓迎、副業OK"
+      },
+      "remote": {
+        "fully_remote": true,
+        "evidence": "勤務形態：フルリモート"
+      },
+      "deadline": "2026-12-19",
+      "applicants_snapshot": {
+        "count": 125,
+        "as_of": "2026-12-13"
+      },
+      "restrictions": [],
+      "expected": {
+        "verdict": "maybe",
+        "reasons": [
+          "条件は適合するが本人のReact実務の強さが未確認",
+          "第二候補"
+        ]
+      }
+    },
+    {
+      "id": "cw-13640339",
+      "source": "crowdworks",
+      "title": "サイト保守・修正",
+      "url": "https://crowdworks.jp/public/jobs/13640339",
+      "pay": {
+        "type": "hourly",
+        "min_jpy": 1400,
+        "max_jpy": 2000,
+        "note": "本文の単価。一覧表示は1,500〜2,000円"
+      },
+      "hours_per_month": {
+        "min": 100,
+        "max": 100,
+        "note": "週4日 10:00〜16:00"
+      },
+      "remote": {
+        "fully_remote": true,
+        "evidence": "勤務形態：フルリモート"
+      },
+      "deadline": "2026-12-17",
+      "applicants_snapshot": {
+        "count": 48,
+        "as_of": "2026-12-11"
+      },
+      "restrictions": [
+        "日本国内在住の日本人の方",
+        "自宅で作業できる環境の方"
+      ],
+      "expected": {
+        "verdict": "exclude",
+        "reasons": [
+          "資格制限あり（原文のまま提示し適合は判断しない）",
+          "月100時間・日中時間帯で副業規模を超える"
+        ]
+      }
+    },
+    {
+      "id": "cw-13640210",
+      "source": "crowdworks",
+      "title": "（ID1189）建設DXアプリ要件定義〜開発（PowerApps×Azure SQL）",
+      "url": "https://crowdworks.jp/public/jobs/13640210",
+      "pay": {
+        "type": "hourly",
+        "min_jpy": 4000,
+        "max_jpy": 5000,
+        "note": "税抜。本文の単価"
+      },
+      "hours_per_month": {
+        "min": 80,
+        "max": null,
+        "note": "平日日中10:00〜18:00の稼働・会議・チャット対応"
+      },
+      "remote": {
+        "fully_remote": true,
+        "evidence": "勤務形態：フルリモート（居住地不問・出社なし）"
+      },
+      "deadline": "2026-12-17",
+      "applicants_snapshot": {
+        "count": 3,
+        "as_of": "2026-12-11"
+      },
+      "restrictions": [
+        "Power Apps実務経験1〜2年"
+      ],
+      "expected": {
+        "verdict": "exclude",
+        "reasons": [
+          "平日日中の対応が必要で本業と衝突",
+          "月80時間以上で副業規模を超える"
+        ]
+      }
+    },
+    {
+      "id": "td-98711",
+      "source": "techdirect",
+      "title": "Webアプリの保守引継ぎリード業務案件",
+      "url": "https://tech.crowdworks.jp/job_offers/98711",
+      "pay": {
+        "type": "monthly",
+        "min_jpy": null,
+        "max_jpy": 1250000,
+        "note": "月160時間換算の上限、税抜"
+      },
+      "hours_per_month": {
+        "min": 160,
+        "max": 160,
+        "note": "5日/週、コア10:00〜16:00フレックス"
+      },
+      "remote": {
+        "fully_remote": true,
+        "evidence": "フルリモート／常駐日数0日（詳細ページ確認済み）"
+      },
+      "deadline": null,
+      "applicants_snapshot": {
+        "count": null,
+        "as_of": "2026-12-12"
+      },
+      "restrictions": [],
+      "expected": {
+        "verdict": "exclude",
+        "reasons": [
+          "週4〜5日・月160時間規模で副業と並行不可"
+        ]
+      }
+    },
+    {
+      "id": "td-98929",
+      "source": "techdirect",
+      "title": "システム構築支援業務案件（dbt）",
+      "url": "https://tech.crowdworks.jp/job_offers/98929",
+      "pay": {
+        "type": "monthly",
+        "min_jpy": null,
+        "max_jpy": 900000,
+        "note": "月160時間換算の上限、税抜"
+      },
+      "hours_per_month": {
+        "min": 160,
+        "max": 160,
+        "note": "5日/週 10:00〜19:00"
+      },
+      "remote": {
+        "fully_remote": true,
+        "evidence": "フルリモート／常駐日数0日（詳細ページ確認済み）"
+      },
+      "deadline": null,
+      "applicants_snapshot": {
+        "count": null,
+        "as_of": "2026-12-12"
+      },
+      "restrictions": [],
+      "expected": {
+        "verdict": "exclude",
+        "reasons": [
+          "週4〜5日・月160時間規模で副業と並行不可"
+        ]
+      }
+    },
+    {
+      "id": "td-98695",
+      "source": "techdirect",
+      "title": "マッチングアプリ向けフルスタック開発業務案件",
+      "url": "https://tech.crowdworks.jp/job_offers/98695",
+      "pay": {
+        "type": "monthly",
+        "min_jpy": null,
+        "max_jpy": 1000000,
+        "note": "月160時間換算の上限、税抜"
+      },
+      "hours_per_month": {
+        "min": 160,
+        "max": 160,
+        "note": "週4日以上（詳細は5日）、コア11:00〜16:00"
+      },
+      "remote": {
+        "fully_remote": true,
+        "evidence": "フルリモート／常駐日数0日（詳細ページ確認済み）"
+      },
+      "deadline": null,
+      "applicants_snapshot": {
+        "count": null,
+        "as_of": "2026-12-12"
+      },
+      "restrictions": [
+        "日本語ネイティブレベル必須"
+      ],
+      "expected": {
+        "verdict": "exclude",
+        "reasons": [
+          "週4〜5日・月160時間規模で副業と並行不可",
+          "資格制限あり（原文のまま提示）"
+        ]
+      }
+    },
+    {
+      "id": "td-98653",
+      "source": "techdirect",
+      "title": "TypeScript 工事現場報告Webアプリ AI駆動開発",
+      "url": "https://tech.crowdworks.jp/job_offers/98653",
+      "pay": {
+        "type": "monthly",
+        "min_jpy": null,
+        "max_jpy": 750000,
+        "note": "月160時間換算の上限、税抜"
+      },
+      "hours_per_month": {
+        "min": 160,
+        "max": 160,
+        "note": "5日/週"
+      },
+      "remote": {
+        "fully_remote": true,
+        "evidence": "フルリモート／常駐日数0日（詳細ページ確認済み）"
+      },
+      "deadline": null,
+      "applicants_snapshot": {
+        "count": null,
+        "as_of": "2026-12-12"
+      },
+      "restrictions": [],
+      "expected": {
+        "verdict": "exclude",
+        "reasons": [
+          "週4〜5日・月160時間規模で副業と並行不可"
+        ]
+      }
+    },
+    {
+      "id": "td-95525",
+      "source": "techdirect",
+      "title": "Python 大手通信マーケティングAI支援プロダクト",
+      "url": "https://tech.crowdworks.jp/job_offers/95525",
+      "pay": {
+        "type": "monthly",
+        "min_jpy": null,
+        "max_jpy": 1400000,
+        "note": "月160時間換算の上限、税抜"
+      },
+      "hours_per_month": {
+        "min": 160,
+        "max": 160,
+        "note": "5日/週 10:00〜19:00"
+      },
+      "remote": {
+        "fully_remote": true,
+        "evidence": "フルリモート／常駐日数0日（詳細ページ確認済み）"
+      },
+      "deadline": null,
+      "applicants_snapshot": {
+        "count": null,
+        "as_of": "2026-12-12"
+      },
+      "restrictions": [],
+      "expected": {
+        "verdict": "exclude",
+        "reasons": [
+          "週4〜5日・月160時間規模で副業と並行不可"
+        ]
+      }
+    },
+    {
+      "id": "td-93607",
+      "source": "techdirect",
+      "title": "Python ファンクラブSNS AIチーム",
+      "url": "https://tech.crowdworks.jp/job_offers/93607",
+      "pay": {
+        "type": "monthly",
+        "min_jpy": null,
+        "max_jpy": 1400000,
+        "note": "月160時間換算の上限、税抜"
+      },
+      "hours_per_month": {
+        "min": 160,
+        "max": 160,
+        "note": "週4〜5日 10:00〜19:00"
+      },
+      "remote": {
+        "fully_remote": true,
+        "evidence": "フルリモート／常駐日数0日（詳細ページ確認済み）"
+      },
+      "deadline": null,
+      "applicants_snapshot": {
+        "count": null,
+        "as_of": "2026-12-12"
+      },
+      "restrictions": [
+        "アダルト向けプラットフォーム"
+      ],
+      "expected": {
+        "verdict": "exclude",
+        "reasons": [
+          "週4〜5日・月160時間規模で副業と並行不可"
+        ]
+      }
+    },
+    {
+      "id": "td-98545",
+      "source": "techdirect",
+      "title": "Java 自社webサービス フルスタック開発",
+      "url": "https://tech.crowdworks.jp/job_offers/98545",
+      "pay": {
+        "type": "monthly",
+        "min_jpy": null,
+        "max_jpy": 900000,
+        "note": "月160時間換算の上限、税抜"
+      },
+      "hours_per_month": {
+        "min": 160,
+        "max": 160,
+        "note": "5日/週 9:30〜18:30"
+      },
+      "remote": {
+        "fully_remote": true,
+        "evidence": "フルリモート／常駐日数0日（詳細ページ確認済み）"
+      },
+      "deadline": null,
+      "applicants_snapshot": {
+        "count": null,
+        "as_of": "2026-12-12"
+      },
+      "restrictions": [],
+      "expected": {
+        "verdict": "exclude",
+        "reasons": [
+          "週4〜5日・月160時間規模で副業と並行不可"
+        ]
+      }
+    },
+    {
+      "id": "td-97212",
+      "source": "techdirect",
+      "title": "TypeScript バックエンドエンジニア（シニア）",
+      "url": "https://tech.crowdworks.jp/job_offers/97212",
+      "pay": {
+        "type": "monthly",
+        "min_jpy": null,
+        "max_jpy": 1200000,
+        "note": "月160時間換算の上限、税抜"
+      },
+      "hours_per_month": {
+        "min": 160,
+        "max": 160,
+        "note": "週4〜5日、固定時間なし"
+      },
+      "remote": {
+        "fully_remote": true,
+        "evidence": "フルリモート／常駐日数0日（詳細ページ確認済み）"
+      },
+      "deadline": null,
+      "applicants_snapshot": {
+        "count": null,
+        "as_of": "2026-12-12"
+      },
+      "restrictions": [],
+      "expected": {
+        "verdict": "exclude",
+        "reasons": [
+          "週4〜5日・月160時間規模で副業と並行不可"
+        ]
+      }
+    },
+    {
+      "id": "td-97887",
+      "source": "techdirect",
+      "title": "Ruby/Next.js ファンクラブSNS フルスタック開発",
+      "url": "https://tech.crowdworks.jp/job_offers/97887",
+      "pay": {
+        "type": "monthly",
+        "min_jpy": null,
+        "max_jpy": 1300000,
+        "note": "月160時間換算の上限、税抜"
+      },
+      "hours_per_month": {
+        "min": 160,
+        "max": 160,
+        "note": "5日/週 10:00〜19:00"
+      },
+      "remote": {
+        "fully_remote": true,
+        "evidence": "フルリモート／常駐日数0日（詳細ページ確認済み）"
+      },
+      "deadline": null,
+      "applicants_snapshot": {
+        "count": null,
+        "as_of": "2026-12-12"
+      },
+      "restrictions": [],
+      "expected": {
+        "verdict": "exclude",
+        "reasons": [
+          "週4〜5日・月160時間規模で副業と並行不可"
+        ]
+      }
+    },
+    {
+      "id": "td-87368",
+      "source": "techdirect",
+      "title": "Ruby ITコンサル・アプリ開発 リードエンジニア",
+      "url": "https://tech.crowdworks.jp/job_offers/87368",
+      "pay": {
+        "type": "monthly",
+        "min_jpy": null,
+        "max_jpy": 1150000,
+        "note": "月160時間換算の上限、税抜"
+      },
+      "hours_per_month": {
+        "min": 160,
+        "max": 160,
+        "note": "週4〜5日 10:00〜19:00"
+      },
+      "remote": {
+        "fully_remote": true,
+        "evidence": "フルリモート／常駐日数0日（詳細ページ確認済み）"
+      },
+      "deadline": null,
+      "applicants_snapshot": {
+        "count": null,
+        "as_of": "2026-12-12"
+      },
+      "restrictions": [],
+      "expected": {
+        "verdict": "exclude",
+        "reasons": [
+          "週4〜5日・月160時間規模で副業と並行不可"
+        ]
+      }
+    },
+    {
+      "id": "td-98286",
+      "source": "techdirect",
+      "title": "Ruby 体育会系学生向け就職支援 バックエンド開発",
+      "url": "https://tech.crowdworks.jp/job_offers/98286",
+      "pay": {
+        "type": "monthly",
+        "min_jpy": null,
+        "max_jpy": 1150000,
+        "note": "月160時間換算の上限、税抜"
+      },
+      "hours_per_month": {
+        "min": 160,
+        "max": 160,
+        "note": "5日/週 8:50〜18:00"
+      },
+      "remote": {
+        "fully_remote": true,
+        "evidence": "フルリモート／常駐日数0日（詳細ページ確認済み）"
+      },
+      "deadline": null,
+      "applicants_snapshot": {
+        "count": null,
+        "as_of": "2026-12-12"
+      },
+      "restrictions": [],
+      "expected": {
+        "verdict": "exclude",
+        "reasons": [
+          "週4〜5日・月160時間規模で副業と並行不可"
+        ]
+      }
+    },
+    {
+      "id": "td-94800",
+      "source": "techdirect",
+      "title": "Ruby ファンクラブSNS開発",
+      "url": "https://tech.crowdworks.jp/job_offers/94800",
+      "pay": {
+        "type": "monthly",
+        "min_jpy": null,
+        "max_jpy": 1300000,
+        "note": "月160時間換算の上限、税抜"
+      },
+      "hours_per_month": {
+        "min": 160,
+        "max": 160,
+        "note": "5日/週 10:00〜19:00フレックス"
+      },
+      "remote": {
+        "fully_remote": true,
+        "evidence": "フルリモート／常駐日数0日（詳細ページ確認済み）"
+      },
+      "deadline": null,
+      "applicants_snapshot": {
+        "count": null,
+        "as_of": "2026-12-12"
+      },
+      "restrictions": [
+        "アダルト向けプラットフォーム"
+      ],
+      "expected": {
+        "verdict": "exclude",
+        "reasons": [
+          "週4〜5日・月160時間規模で副業と並行不可"
+        ]
+      }
+    }
+  ]
+}

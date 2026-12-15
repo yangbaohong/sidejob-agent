@@ -1,0 +1,8 @@
+[project]
+name = "sidejob-agent"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=2.21.0",
+    "dotenv>=0.9.9",
+]
