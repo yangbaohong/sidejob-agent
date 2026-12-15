@@ -1,0 +1,38 @@
+# 真实经历档案（模板）
+# 用法: 复制为 profile.local.yaml 后填写。profile.local.yaml 已被 .gitignore 排除，
+# 不要把邮箱、时薪底线等私人信息提交到公开仓库。
+# 规则: 草稿生成只能引用这里写明的事实；TODO_YANG 未填之前，相关数字一律不写进草稿。
+
+identity:
+  crowdworks_account: moon1024
+  github: https://github.com/yangbanhong   # 改名 yangbaohong 完成后更新（旧链接会自动重定向）
+  qiita: null                              # qiita.com/moon1024 为 404，确认账号后再填
+
+experience:
+  python_years: null          # TODO_YANG: Python 实际经验年数（应募要求①）
+  scope:                      # 已确认（CrowdWorks 主页记载）
+    - FastAPI / Django / Flask での API・バックエンド開発
+    - Selenium によるブラウザ自動化
+    - スクレイピングによるデータ収集・集計・加工・連携
+  crowdworks_record:          # 已确认
+    since: 2020               # Python スクレイピング/自動化案件を複数受注
+    ratings_count: 8
+    ratings_score: 5.0
+  generative_ai_api: null     # TODO_YANG: 生成 AI API 开发经验（有/无、做过什么；本项目开工后据实更新）
+  docker: null                # TODO_YANG: Docker 使用经验
+  ci_cd: null                 # TODO_YANG: CI/CD（GitHub Actions 等）经验
+
+availability:
+  monthly_hours: null         # TODO_YANG: 每月可投入小时（目标岗位为 20–40h/月）
+  time_windows: null          # TODO_YANG: 平日晚几点后 / 周末时段
+  desired_hourly_rate_jpy: null  # TODO_YANG: 希望时薪（目标岗位区间 ¥4,000–5,000）
+
+hard_filters:                 # 筛选层硬规则（已确认的偏好）
+  fully_remote_only: true     # 全程远程，不接受 remote-first / hybrid / 可能出社
+  side_job_scale_only: true   # 与本职并行，不接全职量级（周 4–5 天 / 月 160h）
+  programming_only: true
+  flag_eligibility_restrictions: true  # 国籍/居住地/语言限制原文标出，不自行假设符合
+
+approval:
+  channel: email              # 已确认；具体邮箱只写在 profile.local.yaml，不要提交公开仓库
+  email: null                 # TODO_YANG（仅本地填写）

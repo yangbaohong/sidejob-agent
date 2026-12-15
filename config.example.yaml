@@ -1,0 +1,27 @@
+# sidejob-agent 配置（模板，复制为 config.local.yaml 后按需修改）
+
+collection:
+  source: public_pages_only   # 只读未登录公开页，绝不使用本人账号登录采集
+  runs_per_day: 2             # 低频：每天 1–2 次
+  request_interval_seconds: 5 # 请求间隔，带缓存
+  respect_robots_txt: true
+  on_access_restriction: stop_and_switch_to_manual  # 遇到限制立即停，不绕过
+  record_fetched_at_and_source_for_every_field: true
+
+llm:
+  # provider 抽象：筛选层与草稿层可独立切换。最终选型待 YANG 拍板
+  # 方案 A（混合）: 筛选 qwen-plus（百炼）+ 草稿 claude-sonnet
+  # 方案 B（全 Claude）: 筛选 claude-haiku + 草稿 claude-sonnet，约 ¥80–160/月
+  screening:
+    provider: null   # TODO_YANG: bailian / anthropic
+    model: null      # TODO_YANG: qwen-plus / claude-haiku
+  drafting:
+    provider: anthropic
+    model: claude-sonnet
+  monthly_budget_cap_jpy: 1000  # 建议上限，TODO_YANG 确认
+  # API key 只放环境变量 / .env（已被 .gitignore 排除），不要写进本文件提交
+
+approval:
+  channel: email
+  auto_submit: false        # 红线：永不自动提交应募
+  auto_reply_to_clients: false  # 红线：永不自动回复客户
