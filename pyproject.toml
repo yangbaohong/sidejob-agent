@@ -5,4 +5,5 @@ requires-python = ">=3.11"
 dependencies = [
     "anthropic>=2.21.0",
     "dotenv>=0.9.9",
+    "pytest>=9.2.0",
 ]

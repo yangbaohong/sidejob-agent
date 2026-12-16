@@ -50,7 +50,7 @@ def test_eval_set_hard_rule_cases_match_expected():
             encoding="utf-8"
         )
     )
-    assert len(data["cases"]) == 19
+    assert len(data["cases"]) == 20
     for case in data["cases"]:
         case.pop("expected")  # 最終結論は採点層まで含めた判定
         hard_expected = case.pop("hard_rule_expected")
